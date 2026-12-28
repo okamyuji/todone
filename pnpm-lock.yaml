@@ -49,8 +49,8 @@ importers:
         specifier: 5.1.2
         version: 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
       globals:
-        specifier: ^17.15.0
-        version: 17.15.0
+        specifier: ^17.15.1
+        version: 17.15.1
       jsdom:
         specifier: ^31.3.0
         version: 31.3.0
@@ -936,8 +936,8 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  globals@17.15.0:
-    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
+  globals@17.15.1:
+    resolution: {integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==}
     engines: {node: '>=18'}
 
   html-encoding-sniffer@7.0.0:
@@ -1913,7 +1913,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  globals@17.15.0: {}
+  globals@17.15.1: {}
 
   html-encoding-sniffer@7.0.0:
     dependencies:
